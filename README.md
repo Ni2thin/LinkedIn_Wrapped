@@ -2,7 +2,7 @@
 
 Your LinkedIn year in 15 slides. Yes, the “Congrats!” comments count too.
 
-[Try the live demo](https://linkedin-wrapped-two.vercel.app)
+[Try the live demo](https://linkedin-wrapped-26.vercel.app)
 
 ![The LinkedIn Wrapped home screen with the story style picker and classic demo button](docs/images/home.jpg)
 
