@@ -2,6 +2,8 @@
 
 Your LinkedIn year in 15 slides. Yes, the “Congrats!” comments count too.
 
+[Try the live demo](https://linkedin-wrapped-two.vercel.app)
+
 ![The LinkedIn Wrapped home screen with the story style picker and classic demo button](docs/images/home.jpg)
 
 Hit **Play classic demo** for a look around. To make your own, import your LinkedIn archive or paste your profile link and add a highlight or a few numbers. Your archive stays in your browser.
